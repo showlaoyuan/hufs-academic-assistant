@@ -1,0 +1,60 @@
+{"qa_id": "D01-zh", "intent_id": "D01", "language": "zh", "question": "毕业总共需要多少学分？其中专业和通识各多少？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-01"], "synthetic": true}
+{"qa_id": "D01-ko", "intent_id": "D01", "language": "ko", "question": "졸업하려면 총 몇 학점이 필요하고 전공과 교양은 각각 몇 학점인가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-01"], "synthetic": true}
+{"qa_id": "D01-en", "intent_id": "D01", "language": "en", "question": "How many total, major, and general-education credits are required to graduate?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-01"], "synthetic": true}
+{"qa_id": "D02-zh", "intent_id": "D02", "language": "zh", "question": "毕业至少要读几学期，平均绩点要达到多少？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-02"], "synthetic": true}
+{"qa_id": "D02-ko", "intent_id": "D02", "language": "ko", "question": "졸업하려면 최소 몇 학기를 등록하고 누적 평점평균은 얼마 이상이어야 하나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-02"], "synthetic": true}
+{"qa_id": "D02-en", "intent_id": "D02", "language": "en", "question": "How many semesters and what cumulative GPA are required to graduate?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-02"], "synthetic": true}
+{"qa_id": "D03-zh", "intent_id": "D03", "language": "zh", "question": "毕业申请最晚什么时候提交？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-05"], "synthetic": true}
+{"qa_id": "D03-ko", "intent_id": "D03", "language": "ko", "question": "졸업신청은 언제까지 완료해야 하나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-05"], "synthetic": true}
+{"qa_id": "D03-en", "intent_id": "D03", "language": "en", "question": "What is the deadline for applying to graduate?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-GRADUATION-05"], "synthetic": true}
+{"qa_id": "D04-zh", "intent_id": "D04", "language": "zh", "question": "普通休学一次最多几学期，累计最多几学期？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-01"], "synthetic": true}
+{"qa_id": "D04-ko", "intent_id": "D04", "language": "ko", "question": "일반휴학은 한 번에 최대 몇 학기, 누적 최대 몇 학기까지 가능한가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-01"], "synthetic": true}
+{"qa_id": "D04-en", "intent_id": "D04", "language": "en", "question": "What are the consecutive and cumulative limits for ordinary leave?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-01"], "synthetic": true}
+{"qa_id": "D05-zh", "intent_id": "D05", "language": "zh", "question": "复学申请要在开学前多久提交？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-04"], "synthetic": true}
+{"qa_id": "D05-ko", "intent_id": "D05", "language": "ko", "question": "복학 신청은 개강 몇 주 전까지 해야 하나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-04"], "synthetic": true}
+{"qa_id": "D05-en", "intent_id": "D05", "language": "en", "question": "How long before classes begin must I apply to return from leave?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-04"], "synthetic": true}
+{"qa_id": "D06-zh", "intent_id": "D06", "language": "zh", "question": "大一第一学期可以普通休学吗？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-05"], "synthetic": true}
+{"qa_id": "D06-ko", "intent_id": "D06", "language": "ko", "question": "신입생 첫 학기에 일반휴학을 신청할 수 있나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-05"], "synthetic": true}
+{"qa_id": "D06-en", "intent_id": "D06", "language": "en", "question": "Can a first-semester student take ordinary leave?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LEAVE-05"], "synthetic": true}
+{"qa_id": "D07-zh", "intent_id": "D07", "language": "zh", "question": "转专业需要读满几学期，绩点至少多少？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-01"], "synthetic": true}
+{"qa_id": "D07-ko", "intent_id": "D07", "language": "ko", "question": "전과하려면 몇 학기를 이수하고 평점평균은 얼마 이상이어야 하나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-01"], "synthetic": true}
+{"qa_id": "D07-en", "intent_id": "D07", "language": "en", "question": "How many completed semesters and what GPA are required to change majors?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-01"], "synthetic": true}
+{"qa_id": "D08-zh", "intent_id": "D08", "language": "zh", "question": "转专业后还能转回原专业吗？一共能转几次？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-04"], "synthetic": true}
+{"qa_id": "D08-ko", "intent_id": "D08", "language": "ko", "question": "전과 후 원래 전공으로 돌아갈 수 있나요? 전과는 몇 번 가능한가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-04"], "synthetic": true}
+{"qa_id": "D08-en", "intent_id": "D08", "language": "en", "question": "Can I return to my original major after changing, and how many changes are allowed?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-MAJOR_CHANGE-04"], "synthetic": true}
+{"qa_id": "D09-zh", "intent_id": "D09", "language": "zh", "question": "用托业、托福或雅思满足外语毕业要求分别需要多少分？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-01"], "synthetic": true}
+{"qa_id": "D09-ko", "intent_id": "D09", "language": "ko", "question": "TOEIC, TOEFL, IELTS로 외국어 졸업 요건을 충족하려면 각각 몇 점이 필요한가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-01"], "synthetic": true}
+{"qa_id": "D09-en", "intent_id": "D09", "language": "en", "question": "What TOEIC, TOEFL, or IELTS score satisfies the language requirement?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-01"], "synthetic": true}
+{"qa_id": "D10-zh", "intent_id": "D10", "language": "zh", "question": "外语成绩几年内有效？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-03"], "synthetic": true}
+{"qa_id": "D10-ko", "intent_id": "D10", "language": "ko", "question": "외국어 공인성적은 몇 년 이내 성적만 인정되나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-03"], "synthetic": true}
+{"qa_id": "D10-en", "intent_id": "D10", "language": "en", "question": "How recent must a language test score be?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-03"], "synthetic": true}
+{"qa_id": "D11-zh", "intent_id": "D11", "language": "zh", "question": "可以用汉语或日语成绩代替英语要求吗？需要什么等级？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-05"], "synthetic": true}
+{"qa_id": "D11-ko", "intent_id": "D11", "language": "ko", "question": "중국어 또는 일본어 성적으로 외국어 요건을 충족할 수 있나요? 필요한 등급은 무엇인가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-05"], "synthetic": true}
+{"qa_id": "D11-en", "intent_id": "D11", "language": "en", "question": "Can Chinese or Japanese scores satisfy the language requirement, and at what level?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-LANGUAGE-05"], "synthetic": true}
+{"qa_id": "D12-zh", "intent_id": "D12", "language": "zh", "question": "成绩优秀奖学金要求绩点多少、排名多少？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-01"], "synthetic": true}
+{"qa_id": "D12-ko", "intent_id": "D12", "language": "ko", "question": "성적우수장학금은 평점평균과 학과 순위 기준이 어떻게 되나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-01"], "synthetic": true}
+{"qa_id": "D12-en", "intent_id": "D12", "language": "en", "question": "What GPA and class ranking are required for the merit scholarship?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-01"], "synthetic": true}
+{"qa_id": "D13-zh", "intent_id": "D13", "language": "zh", "question": "外国留学生凭 TOPIK 能获得多少第一学期奖学金？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-05"], "synthetic": true}
+{"qa_id": "D13-ko", "intent_id": "D13", "language": "ko", "question": "외국인 유학생이 TOPIK으로 첫 학기에 받을 수 있는 장학금은 등록금의 몇 퍼센트인가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-05"], "synthetic": true}
+{"qa_id": "D13-en", "intent_id": "D13", "language": "en", "question": "What first-semester tuition scholarship can an international student receive with TOPIK?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-SCHOLARSHIP-05"], "synthetic": true}
+{"qa_id": "D14-zh", "intent_id": "D14", "language": "zh", "question": "每学期最多选多少学分？绩点高能多选吗？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-01"], "synthetic": true}
+{"qa_id": "D14-ko", "intent_id": "D14", "language": "ko", "question": "학기당 최대 몇 학점을 신청할 수 있고 평점이 높으면 더 신청할 수 있나요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-01"], "synthetic": true}
+{"qa_id": "D14-en", "intent_id": "D14", "language": "en", "question": "What is the maximum course load, and can a high GPA increase it?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-01"], "synthetic": true}
+{"qa_id": "D15-zh", "intent_id": "D15", "language": "zh", "question": "什么成绩可以重修？重修最高能得什么成绩？", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-04"], "synthetic": true}
+{"qa_id": "D15-ko", "intent_id": "D15", "language": "ko", "question": "어떤 성적을 받은 과목을 재수강할 수 있고 최고 성적은 무엇인가요?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-04"], "synthetic": true}
+{"qa_id": "D15-en", "intent_id": "D15", "language": "en", "question": "Which grades may be retaken, and what is the highest retake grade?", "expected_behavior": "answer", "gold_chunk_ids": ["DEMO-COURSES-04"], "synthetic": true}
+{"qa_id": "D16-zh", "intent_id": "D16", "language": "zh", "question": "我可以休学吗？", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D16-ko", "intent_id": "D16", "language": "ko", "question": "휴학할 수 있나요?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D16-en", "intent_id": "D16", "language": "en", "question": "Can I take a leave of absence?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D17-zh", "intent_id": "D17", "language": "zh", "question": "我可以转专业吗？", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D17-ko", "intent_id": "D17", "language": "ko", "question": "전과할 수 있나요?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D17-en", "intent_id": "D17", "language": "en", "question": "Can I change my major?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D18-zh", "intent_id": "D18", "language": "zh", "question": "我可以拿到奖学金吗？", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D18-ko", "intent_id": "D18", "language": "ko", "question": "장학금을 받을 수 있나요?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D18-en", "intent_id": "D18", "language": "en", "question": "Can I receive a scholarship?", "expected_behavior": "clarify", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D19-zh", "intent_id": "D19", "language": "zh", "question": "宿舍退费最晚什么时候申请？", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D19-ko", "intent_id": "D19", "language": "ko", "question": "기숙사 환불은 언제까지 신청해야 하나요?", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D19-en", "intent_id": "D19", "language": "en", "question": "What is the deadline for a dormitory refund?", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D20-zh", "intent_id": "D20", "language": "zh", "question": "教授的办公室时间是每周几？", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D20-ko", "intent_id": "D20", "language": "ko", "question": "교수님 연구실 상담 시간은 매주 언제인가요?", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}
+{"qa_id": "D20-en", "intent_id": "D20", "language": "en", "question": "When are the professor’s office hours each week?", "expected_behavior": "abstain", "gold_chunk_ids": [], "synthetic": true}

@@ -1,0 +1,55 @@
+{
+  "version": "undergraduate-v1-core-formal-v1",
+  "protocol": "experiment_protocol_v1.md",
+  "amendment": "experiment_protocol_v1_embedding_retrieval_amendment_2026-11-08.md",
+  "corpus": "data/undergraduate_official_corpus_v1/v1-core_2026-11-07/v1_core_index_input.jsonl",
+  "corpus_sha256": "b33a334b07f8ab07d2c91aba20f55af29a4c52c1dabecc24fa4938586094b0db",
+  "core_manifest": "data/undergraduate_official_corpus_v1/v1-core_2026-11-07/v1_core_manifest.json",
+  "questions": "data/undergraduate_official_corpus_v1/gold_v1_frozen_2026-11-08/gold_v1_questions_60.jsonl",
+  "questions_sha256": "92a25d00c13d08954351c93d509608cc80acca5b59a3bb3c5ff7bc30269de18c",
+  "gold_manifest": "data/undergraduate_official_corpus_v1/gold_v1_frozen_2026-11-08/gold_v1_manifest.json",
+  "experiment_root": "data/experiments/undergraduate_v1_core_formal_v1",
+  "retrieval_unit": "one_complete_frozen_evidence_record",
+  "chunking": false,
+  "embedding": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "snapshot": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "max_seq_length": 512,
+    "dimension": 384,
+    "pooling": "mean",
+    "normalize_embeddings": true,
+    "text_field": "text",
+    "batch_size": 16,
+    "device": "cpu",
+    "local_files_only": true
+  },
+  "retrieval": {
+    "school_filter": "explicit_school_id",
+    "primary_top_k": 1,
+    "save_complete_school_ranking": true,
+    "save_mrr": true,
+    "saturation_top_k": 5,
+    "similarity": "normalized_dot_product",
+    "tie_break": "frozen_evidence_row_order",
+    "query_preprocessing": "strip_only"
+  },
+  "e3": {
+    "top_k": 1,
+    "legacy_generation_script": "scripts/5_generate_answer.py",
+    "temperature": 0,
+    "max_tokens": 800,
+    "enable_thinking": false,
+    "automatic_retries": 0,
+    "table_keys": [
+      "inherited_year_cell",
+      "conditions",
+      "outcomes",
+      "matrix_columns",
+      "matrix_rows",
+      "credit_rows",
+      "table_columns",
+      "table_rows"
+    ]
+  },
+  "e2": "unchanged"
+}

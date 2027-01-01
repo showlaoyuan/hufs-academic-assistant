@@ -1,0 +1,9 @@
+{
+  "generated_for_public_release": "2027-01",
+  "files": {
+    "e1_e5_per_item_ranks.csv": "ac2664ec0b347ce4781e34206928390cd44aeef060ca0ff033e0486d4c6b011a",
+    "e1_minilm_per_item_ranks.csv": "7ff7ec9cfae9d2aca454e3ccdbf849cf2fb52d588e67ad6f4365d527b35f6efe",
+    "e2_e3_aggregate_counts.json": "9de87d4deb644f737a44ce46618534feadba5c33e1bfe72b66aa38443c189f72",
+    "e2_e3_per_item_scores.csv": "13f101559d596c2556447cc4d9c2d6a0b9017c0b46f7e0cff1383c69f45c9030"
+  }
+}

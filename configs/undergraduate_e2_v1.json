@@ -1,0 +1,11 @@
+{
+  "version": "undergraduate-gold-v1-e2-oracle-context-full60",
+  "formal_config": "configs/undergraduate_formal_v1.json",
+  "groups": "data/undergraduate_official_corpus_v1/gold_v1_frozen_2026-11-08/gold_v1_groups_20.jsonl",
+  "groups_sha256": "6b2d26cd1ae50634e6100ad452ab1082234f5eda4022642c0b8f9e5046c11ce2",
+  "group_count": 20,
+  "question_count": 60,
+  "languages": ["zh", "ko", "en"],
+  "selection": "all_frozen_groups",
+  "retrieval": false
+}

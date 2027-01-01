@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HUFS 학사 도우미</title>
+<link rel="stylesheet" href="/recording/style.css">
+<script src="/recording/app.js" type="module"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="brand"><b>HUFS.</b><span data-copy="brand">학사 도우미</span></div>
+  <div class="tools">
+    <div class="languages" role="group" aria-label="Interface language"><i aria-hidden="true"></i><button type="button" data-lang="ko" aria-pressed="true">한국어</button><button type="button" data-lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    <button class="menu" type="button" popovertarget="nav" aria-label="Menu"><span aria-hidden="true"></span></button>
+    <nav popover id="nav"><a href="/" data-copy="home">홈</a><a href="#question" data-copy="qa">질의응답</a><a href="/workspace#sources" data-copy="sources">자료</a><a href="/workspace#about" data-copy="about">시스템 소개</a></nav>
+  </div>
+</header>
+<main>
+  <form class="composer">
+    <label for="question" data-copy="label">어떤 도움이 필요하세요?</label>
+    <textarea rows="2" id="question" placeholder="학사 질문을 입력하세요…" required></textarea>
+    <div class="composer-bottom">
+      <span id="request-status" role="status"></span>
+      <button type="button" id="reset-followup" class="concise" hidden></button>
+      <button type="submit" class="concise" hidden></button>
+      <button type="submit" class="send"><span data-copy="send">질문하기</span><span aria-hidden="true">↑</span></button>
+    </div>
+  </form>
+  <section class="shortcuts" aria-label="Academic topics"></section>
+</main>
+<footer data-copy="footer">한국외국어대학교 컴퓨터공학부 졸업논문 연구용 프로토타입</footer>
+</body>
+</html>

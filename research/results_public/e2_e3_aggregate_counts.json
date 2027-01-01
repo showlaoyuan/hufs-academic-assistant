@@ -1,0 +1,452 @@
+{
+  "source": "Sanitized aggregate counts exported from the signed formal E2/E3 statistics; no questions, answers, evidence text, or annotator notes.",
+  "annotation_sha256": "f4e179af9c937a546f1a12abf6a30587db1edf93c17ebcf9167d534693ce44c1",
+  "summary": {
+    "E2": {
+      "all": {
+        "responses": 96,
+        "fact_precision": [
+          225,
+          229
+        ],
+        "necessary_fact_coverage": [
+          177,
+          189
+        ],
+        "strict_correctness": [
+          74,
+          84
+        ],
+        "population": [
+          57,
+          63
+        ],
+        "conditions": [
+          71,
+          87
+        ],
+        "exceptions": [
+          24,
+          27
+        ],
+        "answer_language": [
+          96,
+          96
+        ],
+        "answer_behavior": [
+          84,
+          84
+        ],
+        "false_refusal": [
+          0,
+          84
+        ],
+        "clarify_behavior": [
+          0,
+          6
+        ],
+        "abstain_behavior": [
+          6,
+          6
+        ]
+      },
+      "zh": {
+        "responses": 32,
+        "fact_precision": [
+          76,
+          78
+        ],
+        "necessary_fact_coverage": [
+          60,
+          63
+        ],
+        "strict_correctness": [
+          24,
+          28
+        ],
+        "population": [
+          19,
+          21
+        ],
+        "conditions": [
+          23,
+          29
+        ],
+        "exceptions": [
+          9,
+          9
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          28,
+          28
+        ],
+        "false_refusal": [
+          0,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      },
+      "ko": {
+        "responses": 32,
+        "fact_precision": [
+          74,
+          74
+        ],
+        "necessary_fact_coverage": [
+          59,
+          63
+        ],
+        "strict_correctness": [
+          26,
+          28
+        ],
+        "population": [
+          19,
+          21
+        ],
+        "conditions": [
+          25,
+          29
+        ],
+        "exceptions": [
+          8,
+          9
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          28,
+          28
+        ],
+        "false_refusal": [
+          0,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      },
+      "en": {
+        "responses": 32,
+        "fact_precision": [
+          75,
+          77
+        ],
+        "necessary_fact_coverage": [
+          58,
+          63
+        ],
+        "strict_correctness": [
+          24,
+          28
+        ],
+        "population": [
+          19,
+          21
+        ],
+        "conditions": [
+          23,
+          29
+        ],
+        "exceptions": [
+          7,
+          9
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          28,
+          28
+        ],
+        "false_refusal": [
+          0,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      }
+    },
+    "E3": {
+      "all": {
+        "responses": 96,
+        "fact_precision": [
+          275,
+          307
+        ],
+        "necessary_fact_coverage": [
+          135,
+          189
+        ],
+        "strict_correctness": [
+          51,
+          84
+        ],
+        "population": [
+          44,
+          63
+        ],
+        "conditions": [
+          50,
+          87
+        ],
+        "exceptions": [
+          19,
+          30
+        ],
+        "answer_language": [
+          96,
+          96
+        ],
+        "answer_behavior": [
+          70,
+          84
+        ],
+        "false_refusal": [
+          12,
+          84
+        ],
+        "clarify_behavior": [
+          0,
+          6
+        ],
+        "abstain_behavior": [
+          6,
+          6
+        ]
+      },
+      "zh": {
+        "responses": 32,
+        "fact_precision": [
+          103,
+          116
+        ],
+        "necessary_fact_coverage": [
+          42,
+          63
+        ],
+        "strict_correctness": [
+          18,
+          28
+        ],
+        "population": [
+          14,
+          21
+        ],
+        "conditions": [
+          17,
+          29
+        ],
+        "exceptions": [
+          7,
+          9
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          21,
+          28
+        ],
+        "false_refusal": [
+          5,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      },
+      "ko": {
+        "responses": 32,
+        "fact_precision": [
+          87,
+          95
+        ],
+        "necessary_fact_coverage": [
+          50,
+          63
+        ],
+        "strict_correctness": [
+          20,
+          28
+        ],
+        "population": [
+          16,
+          21
+        ],
+        "conditions": [
+          20,
+          29
+        ],
+        "exceptions": [
+          6,
+          11
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          26,
+          28
+        ],
+        "false_refusal": [
+          2,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      },
+      "en": {
+        "responses": 32,
+        "fact_precision": [
+          85,
+          96
+        ],
+        "necessary_fact_coverage": [
+          43,
+          63
+        ],
+        "strict_correctness": [
+          13,
+          28
+        ],
+        "population": [
+          14,
+          21
+        ],
+        "conditions": [
+          13,
+          29
+        ],
+        "exceptions": [
+          6,
+          10
+        ],
+        "answer_language": [
+          32,
+          32
+        ],
+        "answer_behavior": [
+          23,
+          28
+        ],
+        "false_refusal": [
+          5,
+          28
+        ],
+        "clarify_behavior": [
+          0,
+          2
+        ],
+        "abstain_behavior": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  "citations": {
+    "E2": {
+      "citation_precision": [
+        103,
+        105
+      ],
+      "signed_citation_coverage": [
+        174,
+        189
+      ],
+      "coverage_requiring_full_fact": [
+        174,
+        189
+      ],
+      "reported_citation_coverage": [
+        174,
+        189
+      ],
+      "reported_coverage_by_language": {
+        "zh": [
+          58,
+          63
+        ],
+        "ko": [
+          59,
+          63
+        ],
+        "en": [
+          57,
+          63
+        ]
+      }
+    },
+    "E3": {
+      "citation_precision": [
+        145,
+        155
+      ],
+      "signed_citation_coverage": [
+        135,
+        189
+      ],
+      "coverage_requiring_full_fact": [
+        132,
+        189
+      ],
+      "reported_citation_coverage": [
+        132,
+        189
+      ],
+      "reported_coverage_by_language": {
+        "zh": [
+          42,
+          63
+        ],
+        "ko": [
+          48,
+          63
+        ],
+        "en": [
+          42,
+          63
+        ]
+      }
+    }
+  }
+}
